@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · Hush! No Disturbance</title>
+<style>
+    :root {
+        --text: #1d1d1f;
+        --secondary: #6e6e73;
+        --bg: #ffffff;
+        --card: #f5f5f7;
+        --border: #d2d2d7;
+        --accent: #0071e3;
+        --max-w: 760px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+    }
+    header {
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        padding: 24px 0;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+    }
+    header h1 {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 0 24px;
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+    }
+    header p {
+        max-width: var(--max-w);
+        margin: 4px auto 0;
+        padding: 0 24px;
+        color: var(--secondary);
+        font-size: 15px;
+    }
+    .topbar {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 10px 24px 0;
+        font-size: 14px;
+    }
+    .topbar a { margin-right: 16px; }
+    .last-updated {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 16px 24px 0;
+        color: var(--secondary);
+        font-size: 14px;
+    }
+    main {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 28px 24px 64px;
+    }
+    section { margin-bottom: 34px; }
+    h2 {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        letter-spacing: -0.01em;
+    }
+    h3 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 16px 0 6px;
+    }
+    p, li { font-size: 16px; color: #333; }
+    p + p { margin-top: 10px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    .card {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 18px 22px;
+        margin: 14px 0;
+    }
+    .card h3 { margin-top: 0; }
+    .highlight {
+        background: rgba(0,113,227,0.08);
+        border-left: 3px solid var(--accent);
+        border-radius: 6px;
+        padding: 14px 18px;
+        margin: 14px 0;
+    }
+    footer {
+        border-top: 1px solid var(--border);
+        padding: 24px;
+        text-align: center;
+        color: var(--secondary);
+        font-size: 14px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    strong { color: var(--text); }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--secondary); font-weight: 600; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>隐私政策</h1>
+    <p>Hush! No Disturbance（别吵醒它）</p>
+</header>
+
+<div class="topbar">
+    <a href="privacy.html">English</a>
+    <a href="support-zh.html">技术支持</a>
+</div>
+
+<div class="last-updated">最后更新：2026 年 12 月 10 日</div>
+
+<main>
+
+<section>
+    <p>Hush! No Disturbance（以下简称"本应用"）是一款关于"保持安静、别吵醒熟睡小猪"的游戏。它的设计目标是在你的设备上完全本地运行：没有账号系统，没有我们自己的后端服务器，也不含任何广告、统计或追踪 SDK。</p>
+    <div class="highlight">
+        <p><strong>一句话总结：</strong>本应用不收集你的个人数据，不上传你的音频；除非你主动填写第三方 AI 密钥，否则任何信息都不会离开你的设备。</p>
+    </div>
+</section>
+
+<section>
+    <h2>1. 应用会用到设备上的哪些能力</h2>
+
+    <table>
+        <tr>
+            <th>权限</th>
+            <th>用途</th>
+            <th>数据去向</th>
+        </tr>
+        <tr>
+            <td><strong>麦克风</strong></td>
+            <td>检测环境音量，让噪音可以吵醒小猪。</td>
+            <td>音量在内存中实时分析后立即丢弃，不录音、不保存、不上传。</td>
+        </tr>
+        <tr>
+            <td><strong>运动与传感器</strong></td>
+            <td>检测手机被晃动的幅度。</td>
+            <td>加速度计与陀螺仪读数仅在内存中处理，不做任何存储。</td>
+        </tr>
+        <tr>
+            <td><strong>本地网络</strong></td>
+            <td>碰一碰对战：搜索附近的另一台手机。</td>
+            <td>仅在同一局域网的两台设备之间直接交换对局状态，不经过我们的服务器。</td>
+        </tr>
+    </table>
+
+    <p>这三项在实际使用中都是可选的：拒绝麦克风权限后，游戏仍可用"晃动"继续玩。任何权限都可以随时在 iOS 设置中修改。</p>
+</section>
+
+<section>
+    <h2>2. 保存在你设备上的数据</h2>
+    <p>本应用会在自己的沙盒内保存少量数据：</p>
+    <ul>
+        <li>成绩与历史记录</li>
+        <li>所选形象、语言、声音偏好</li>
+        <li>每日免费局数计数</li>
+    </ul>
+    <p>这些数据不会离开你的设备，我们不参与 iCloud 同步，也无法看到。</p>
+</section>
+
+<section>
+    <h2>3. Game Center</h2>
+    <p>如果你登录了 Game Center，成绩会上传到 Apple 的排行榜，由 Apple 依据 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>处理。我们只能看到游戏内排行榜展示的条目，不会获得你的 Apple 账户信息。登录是可选的。</p>
+</section>
+
+<section>
+    <h2>4. 内购</h2>
+    <p>高级解锁是一次性非消耗型购买，支付流程完全由 Apple 通过 App Store 处理。我们不会看到、接收或保存你的支付信息。应用只会收到 Apple 返回的、经过签名的购买有效性确认，并把解锁状态保存在本机。</p>
+</section>
+
+<section>
+    <h2>5. 可选的 AI 弹幕（Live Chat AI）</h2>
+    <p>游戏可以显示可选的直播弹幕式评论。默认走端上模型（或内置台词），完全离线可用。</p>
+    <p>你可以在设置里自行填写第三方 AI 服务商的 API Key。若你这样做：</p>
+    <ul>
+        <li>游戏生成的提示词会<strong>从你的设备直接发送</strong>到你选择的服务商。</li>
+        <li>我们不运营、不代理、不记录、也收不到这些请求。</li>
+        <li>你的密钥保存在本机 iOS 钥匙串中，不会发送给我们。</li>
+        <li>该服务商如何处理请求，适用其自己的隐私政策。</li>
+    </ul>
+    <p>如果你不填写密钥，应用不会发起任何相关网络请求。</p>
+</section>
+
+<section>
+    <h2>6. 我们不收集的信息</h2>
+    <ul>
+        <li>姓名、邮箱、手机号或任何账号信息</li>
+        <li>广告标识符（IDFA），也不含广告 SDK</li>
+        <li>可识别个人身份的第三方统计或崩溃上报 SDK</li>
+        <li>精确或粗略位置</li>
+        <li>通讯录、照片、文件、健康数据</li>
+    </ul>
+</section>
+
+<section>
+    <h2>7. 数据保留与删除</h2>
+    <p>应用保存的所有内容都在本机沙盒内。你可以随时在<strong>设置 → 清除全部记录</strong>中清空成绩；删除应用即会移除其全部数据。每日局数计数每天自动归零。</p>
+</section>
+
+<section>
+    <h2>8. 儿童隐私</h2>
+    <p>本应用不面向 13 周岁以下儿童。由于我们不对任何人收集个人信息，自然也不会收集儿童的个人信息。</p>
+</section>
+
+<section>
+    <h2>9. 你的权利（GDPR / CCPA）</h2>
+    <p>由于我们不在任何服务器上收集或存储个人数据，服务端不存在可供导出、更正或删除的数据。应用产生的数据完全在你的设备上、由你掌控。如对某项具体权利有疑问，可通过下方邮箱联系我们。</p>
+</section>
+
+<section>
+    <h2>10. 政策变更</h2>
+    <p>若应用的数据处理方式发生变化，我们会更新本页面及顶部的日期；重要变更也会在版本更新说明中注明。</p>
+</section>
+
+<section>
+    <h2>11. 联系我们</h2>
+    <div class="card">
+        <p>如对本政策或应用中的隐私处理有疑问：</p>
+        <p style="margin-top: 8px;">📧 <a href="mailto:yang-nigoolasi@foxmail.com">yang-nigoolasi@foxmail.com</a></p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Hush! No Disturbance · <a href="support-zh.html">技术支持</a> · <a href="privacy.html">English</a></p>
+</footer>
+
+</body>
+</html>
